@@ -1,3 +1,3 @@
 2026-12-23
-Compiled game from private WGTB source commit f43bf324af237a845e00ab3049342861898d1b25.
-Competitive bot bidding, optional misdeal rules, remembered table settings, public table listing, and autocomplete requiring every legal play to guarantee the individual player's remaining tricks without inspecting hidden cards. 14 automated tests passed.
+Compiled game from private WGTB source commit ce2eb68cfee49ca52856302d1d6194d0b2f2969c.
+Compact table settings: dealer peek first, master misdeals switch, optional child controls and remembered selections. 16 automated tests passed.
