@@ -1,3 +1,3 @@
 2026-12-23
-Compiled game from private WGTB source with browser and app icons from commit fa2dc48622eef02cbe46e8771946372d261de1d8.
-Original bird artwork used for browser tab and installed web app icons. Game JavaScript unchanged from the preceding release.
+Compiled game from private WGTB source with browser and app icon changes from commit 4f5f07970472f9d2ac4a363aebcab37804243de0.
+Trim remaining transparency and enlarge the original bird artwork within icon safe areas. Game JavaScript unchanged.
