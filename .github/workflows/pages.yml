@@ -1,0 +1,42 @@
+name: Publish WGTB web release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: wgtb-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble and verify compiled release
+        run: |
+          cat release/release.zip.part-* > "$RUNNER_TEMP/wgtb-release.zip"
+          expected="$(cat release/sha256.txt)"
+          printf '%s  %s\n' "$expected" "$RUNNER_TEMP/wgtb-release.zip" | sha256sum -c -
+          mkdir -p dist
+          unzip -q "$RUNNER_TEMP/wgtb-release.zip" -d dist
+          test -s dist/index.html
+          test -s dist/main.dart.js
+          test -d dist/assets
+          touch dist/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Deploy compiled game to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
