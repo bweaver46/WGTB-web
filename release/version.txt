@@ -1,2 +1,3 @@
 2026-12-22
-Compiled from private WGTB source commit 8af51b7432b3bf62ad698c364b60632b43c07c95.
+Compiled from private WGTB source commit d8d35e82bdba800da075a40a9b27d5539a62ad2d.
+Original game project commit ec1820a6419bdbd98d6ea8bca25249beb42faa07.

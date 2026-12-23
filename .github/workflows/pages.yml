@@ -29,6 +29,8 @@ jobs:
           printf '%s  %s\n' "$expected" "$RUNNER_TEMP/wgtb-release.zip" | sha256sum -c -
           mkdir -p dist
           unzip -q "$RUNNER_TEMP/wgtb-release.zip" -d dist
+          printf '%s  %s\n' "$(cat release/overlay.sha256)" "release/overlay.zip" | sha256sum -c -
+          python3 release/apply_overlay.py
           test -s dist/index.html
           test -s dist/main.dart.js
           test -d dist/assets
