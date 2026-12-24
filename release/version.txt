@@ -1,3 +1,3 @@
-2026-12-24 (packaged 2026-12-24T21:50:09Z)
-Compiled game from private WGTB source commit 1d803200596fef7fb6404b2454123c0ed23249bd.
-Computers now finish hands they are certain to win, online and in single-player, and lifted cards are no longer cut off. 106 automated tests passed.
+2026-12-24 (packaged 2026-12-24T21:57:23Z)
+Compiled game from private WGTB source commit 8c4e510dc115c9e86f2327fb14297c96bc40d010.
+Smaller table header: one score box per team, and hand, bid and trump on three larger lines. 107 automated tests passed.
