@@ -1,3 +1,3 @@
-2026-12-24 (packaged 2026-12-24T23:11:28Z)
-Compiled game from private WGTB source commit 497818097e27aa097de575702dd318f028aab3fa.
-Public waiting rooms with bot seats, ready checks and boot votes; computer seats open between hands; partner names; misdeal card lowered to 10. 126 automated tests passed.
+2026-12-24 (packaged 2026-12-24T23:27:00Z)
+Compiled game from private WGTB source commit f6f3cbe3074c31bad09a4199d4ee66c50678e2d1.
+Computers bid higher in Four Aces and All In. 130 automated tests passed.
