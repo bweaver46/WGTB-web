@@ -1,3 +1,3 @@
-2026-12-25 (packaged 2026-12-25T05:11:39Z)
-Compiled game from private WGTB source commit c54a132023eb02d57c694ee4bd68d1b9b025c197.
-Play Solo and Play Online buttons that say who you play with.
+2026-12-25 (packaged 2026-12-25T05:20:05Z)
+Compiled game from private WGTB source commit ae7414660918e2cc1d6720b307f74b91c9b3503f.
+Smarter computer players and a shorter trick pause; leaving an online match returns to the Online Game page.
