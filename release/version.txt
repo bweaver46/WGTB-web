@@ -1,3 +1,3 @@
-2026-12-25 (packaged 2026-12-25T05:01:42Z)
-Compiled game from private WGTB source commit 7c95f0a37690c9084a1159d506a3c37bd2b6dda0.
-Online games run on the server, with records and rank. The host can leave without ending the match. 173 automated tests passed.
+2026-12-25 (packaged 2026-12-25T05:11:39Z)
+Compiled game from private WGTB source commit c54a132023eb02d57c694ee4bd68d1b9b025c197.
+Play Solo and Play Online buttons that say who you play with.
