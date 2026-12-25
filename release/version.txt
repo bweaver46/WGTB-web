@@ -1,3 +1,3 @@
-2026-12-25 (packaged 2026-12-25T12:59:03Z)
-Compiled game from private WGTB source commit 859b4700ad26d571bd4f1fdb25c39d8fe09a0dd7.
-Privacy pages say who has a recovery code.
+2026-12-25 (packaged 2026-12-25T13:05:34Z)
+Compiled game from private WGTB source commit e1eea4172cdcc36ca01c2ec5da3c285384d8f4a0.
+Guests are cleaned up after a day
