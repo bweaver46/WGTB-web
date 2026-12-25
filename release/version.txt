@@ -1,3 +1,3 @@
-2026-12-25 (packaged 2026-12-25T12:19:03Z)
-Compiled game from private WGTB source commit fba0be7eda27dc94eb4ac34a94234a482c8b12c8.
-Show a private room on a TV
+2026-12-25 (packaged 2026-12-25T12:24:06Z)
+Compiled game from private WGTB source commit e539a04a7d8ddd322397516909ad3366e5bbb3a3.
+Simpler reasons for reporting a player.
