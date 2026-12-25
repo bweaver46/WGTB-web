@@ -1,3 +1,3 @@
-2026-12-25 (packaged 2026-12-25T12:39:13Z)
-Compiled game from private WGTB source commit 54857a2bbd9c4c0f9b6de29527e4ef57810cd177.
-privacy link on the birthday question
+2026-12-25 (packaged 2026-12-25T12:43:14Z)
+Compiled game from private WGTB source commit 62679ec06a9ca7f39180478ad2e34fe56a042a59.
+Fonts and display files served from our own site.
