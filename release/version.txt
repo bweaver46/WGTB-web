@@ -1,3 +1,3 @@
-2026-12-25 (packaged 2026-12-25T12:04:17Z)
-Compiled game from private WGTB source commit 63fda239e294144c5197e7310194feb7bcfb7ff4.
-age check
+2026-12-25 (packaged 2026-12-25T12:19:03Z)
+Compiled game from private WGTB source commit fba0be7eda27dc94eb4ac34a94234a482c8b12c8.
+Show a private room on a TV
