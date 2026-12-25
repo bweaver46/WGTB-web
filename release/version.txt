@@ -1,3 +1,3 @@
-2026-12-25 (packaged 2026-12-25T05:55:18Z)
-Compiled game from private WGTB source commit 9b33c12f4340873b02301ce54acb13381ee9563e.
-Brighter yellow for trumps, and TRUMPS wording.
+2026-12-25 (packaged 2026-12-25T05:58:24Z)
+Compiled game from private WGTB source commit 79d01f782040858b8b2e2a3408c0234bd1bcc202.
+Quick messages at the table
