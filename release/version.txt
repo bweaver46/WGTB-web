@@ -1,3 +1,3 @@
-2026-12-25 (packaged 2026-12-25T12:29:04Z)
-Compiled game from private WGTB source commit c50882b1c491f2b3d77d8fef8236f4c837913dae.
-Players can report cheating.
+2026-12-25 (packaged 2026-12-25T12:39:13Z)
+Compiled game from private WGTB source commit 54857a2bbd9c4c0f9b6de29527e4ef57810cd177.
+privacy link on the birthday question
