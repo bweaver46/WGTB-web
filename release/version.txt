@@ -1,3 +1,3 @@
-2026-12-25 (packaged 2026-12-25T05:51:49Z)
-Compiled game from private WGTB source commit 014eefe4f65a85f701c4f8328d2bac423aa9cca5.
-More time for the widow, and an Are you still there question before a computer steps in.
+2026-12-25 (packaged 2026-12-25T05:55:18Z)
+Compiled game from private WGTB source commit 9b33c12f4340873b02301ce54acb13381ee9563e.
+Brighter yellow for trumps, and TRUMPS wording.
