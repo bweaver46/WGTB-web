@@ -1,3 +1,3 @@
-2026-12-26 (packaged 2026-12-26T14:00:26Z)
-Compiled game from private WGTB source commit 610346f4339ed3921cdaae32e47ea5ec6daae3c4.
-daily ranking and streaks
+2026-12-26 (packaged 2026-12-26T14:15:49Z)
+Compiled game from private WGTB source commit 0eba534b381fd4bc78349766be89c87ebb4ebb55.
+Always-open public rooms with computer players
