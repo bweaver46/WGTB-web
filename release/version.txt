@@ -1,3 +1,3 @@
-2027-01-01 (packaged 2027-01-01T04:14:01Z)
-Compiled game from private WGTB source commit 098b200c14f33795bb34978f3c08ee685ed2f7a5.
-Boing and wah-wah sounds, underlined 6 and 9, privacy wording, bluffing bots
+2027-01-01 (packaged 2027-01-01T04:22:48Z)
+Compiled game from private WGTB source commit 1b2a87759703551e4d9d493d4c0b90e482718bed.
+Arched hand on phones, TV tricks in the middle
